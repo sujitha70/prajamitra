@@ -1,9 +1,11 @@
 # Pathakam Mitra (పథకం మిత్ర)
 
+**Live app:** https://pathakam-mitra.streamlit.app/
+
 An AI-powered citizen assistant that simplifies Andhra Pradesh government welfare schemes and official notices into plain **Telugu**, **Hindi**, and **English**, checks eligibility, generates downloadable document checklists, and answers questions strictly grounded in official data.
 
 ## Core Features
-- **90+ AP & Central Welfare Schemes:** Searchable and filterable by category.
+- **190 AP & Central Welfare Schemes:** Searchable and filterable by category.
 - **Multi-Modal Input:** Browse schemes, upload PDF notices, upload/snap notice photos (Gemini Vision OCR), or paste raw text.
 - **Plain-Language Simplifier + Audio:** Clear summaries in Telugu, Hindi, or English with one-click voice playback (`gTTS`).
 - **Eligibility Checker:** Rule-by-rule check based on age, gender, category, income, occupation, landholding, and AP Rice Card status.
@@ -16,7 +18,7 @@ An AI-powered citizen assistant that simplifies Andhra Pradesh government welfar
    pip install -r requirements.txt
    ```
 2. Add your `GEMINI_API_KEY` to `.env`.
-3. Parse the 90-scheme Markdown dataset into JSON:
+3. Parse the 190-scheme Markdown dataset into JSON:
    ```bash
    python parse_schemes.py
    ```
